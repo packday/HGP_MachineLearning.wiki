@@ -1,3 +1,7 @@
+## What is Machine Learning?
+
+
+#### Definition
 Arthur Samuel defines ML as “the field of study that gives computers the ability to learn without being explicitly programmed.”
 
 Tom Mitchell defines ML as “[a] computer program is said to learn from experience E with respect to some class of tasks T and performance measure P, if its performance at tasks in T, as measured by P, improves with experience E.”
@@ -17,3 +21,5 @@ Clustering Example: Taking a list of NBA player data and stats and grouping play
 You are given a data set and already know what our correct output should look like, getting a sense of the relationship between the output and input. Essential, you are given the “the right answers”.
 
 There are two kinds of supervised learning problems REGRESSION & CLASSIFICATION. Regression is trying to determining the results in a continuous output. Classification is outputting inputs into categories.
+
+## Linear Regression
