@@ -12,9 +12,11 @@ P = the percent of games won in the world tournament.<br>
 
 The goal of any Machine Learning problem as stated in the given definition is to improve the performance over some task given enough experience. The components of a ML problem are stated above; the first step in formulating a problem is to define the **target function**, what exactly do you want the model to learn. Next comes characterizing the experience for the model, which is a set of data that is separated into a training set and a testing set. In the context of Supervised Learning where the correct answer or desired label is also supplied with the data point. The chosen model is fed <X, Y> value pairs from the training set, and then evaluated on the test set. The performance measure is how well the model learned the target function. This is indicated by how well the model can generalize during the testing phase. 
 
-**Selecting a Target Function**
-This step is a major design choice, the Target Function determines exactly what type of knowledge will be learned and how this will be used by the by performance program. How the function is represented involves weighing tradeoffs. On one hand, we wish to choose a very expressive model (the type of learning algorithm), which determines what type of things that can be learned. The more expressive and complex the model, the more complex tasks that can be learned. The tradeoff is that more data is needed to train more complex models.
+![ML](http://web.ist.utl.pt/~catarina.p.moreira/images/learning-to-rank-framework-color.png)
 
+**Selecting a Target Function**
+
+This step is a major design choice, the Target Function determines exactly what type of knowledge will be learned and how this will be used by the by performance program. How the function is represented involves weighing tradeoffs. On one hand, we wish to choose a very expressive model (the type of learning algorithm), which determines what type of things that can be learned. The more expressive and complex the model, the more complex tasks that can be learned. The tradeoff is that more data is needed to train more complex models.
 
 ![Curse of Dimensionality](https://haifengl.files.wordpress.com/2016/01/cursedimensionality.jpg?w=529&h=521)
 
