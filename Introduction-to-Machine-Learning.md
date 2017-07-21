@@ -36,3 +36,25 @@ You are given a data set and already know what our correct output should look li
 There are two kinds of supervised learning problems REGRESSION & CLASSIFICATION. Regression is trying to determining the results in a continuous output. Classification is outputting inputs into categories.
 
 ## Linear Regression
+In simple linear regression, we predict scores on one variable from the scores on a second variable. The variable we are predicting is called the criterion variable and is referred to as Y. The variable we are basing our predictions on is called the predictor variable and is referred to as X. When there is only one predictor variable, the prediction method is called simple regression. In simple linear regression, the topic of this section, the predictions of Y when plotted as a function of X form a straight line.
+The example data in Table 1 are plotted in Figure 1. You can see that there is a positive relationship between X and Y. If you were going to predict Y from X, the higher the value of X, the higher your prediction of Y.
+
+X | Y
+- | -
+1.00 | 1.00
+2.00 | 2.00
+3.00 | 1.30
+4.00 | 3.75
+5.00 | 2.25
+
+![plot](http://onlinestatbook.com/2/regression/graphics/points_only.gif)
+
+The error of prediction for a point is the value of the point minus the predicted value (the value on the line). Table 2 shows the predicted values (Y') and the errors of prediction (Y-Y'). For example, the first point has a Y of 1.00 and a predicted Y (called Y') of 1.21. Therefore, its error of prediction is -0.21.
+
+X | Y | Y' | Y-Y' | (Y-Y')2
+- | - | -- | ---- | -------
+1.00 | 1.00 | 1.210 | -0.210 | 0.044
+2.00 | 2.00 | 1.635 | 0.365 | 0.133
+3.00 | 1.30 | 2.060 | -0.760 | 0.578
+4.00 | 3.75 | 2.485 | 1.265 | 1.600
+5.00 | 2.25 | 2.910 | -0.660 | 0.436
