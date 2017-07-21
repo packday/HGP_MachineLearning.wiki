@@ -51,6 +51,8 @@ X | Y
 
 The error of prediction for a point is the value of the point minus the predicted value (the value on the line). Table 2 shows the predicted values (Y') and the errors of prediction (Y-Y'). For example, the first point has a Y of 1.00 and a predicted Y (called Y') of 1.21. Therefore, its error of prediction is -0.21.
 
+![](http://onlinestatbook.com/2/regression/graphics/reg_error.gif)
+
 X | Y | Y' | Y-Y' | (Y-Y')2
 --|--|----|-----|--------
 1.00 | 1.00 | 1.210 | -0.210 | 0.044 | 
@@ -58,3 +60,17 @@ X | Y | Y' | Y-Y' | (Y-Y')2
 3.00 | 1.30 | 2.060 | -0.760 | 0.578 | 
 4.00 | 3.75 | 2.485 | 1.265 | 1.600 | 
 5.00 | 2.25 | 2.910 | -0.660 | 0.436 |
+
+You may have noticed that we did not specify what is meant by "best-fitting line." By far, the most commonly-used criterion for the best-fitting line is the line that minimizes the sum of the squared errors of prediction. That is the criterion that was used to find the line in Figure 2. The last column in Table 2 shows the squared errors of prediction. The sum of the squared errors of prediction shown in Table 2 is lower than it would be for any other regression line.
+The formula for a regression line is
+Y' = bX + A
+
+where Y' is the predicted score, b is the slope of the line, and A is the Y intercept. The equation for the line in Figure 2 is
+Y' = 0.425X + 0.785
+
+For X = 1,
+Y' = (0.425)(1) + 0.785 = 1.21.
+
+For X = 2,
+Y' = (0.425)(2) + 0.785 = 1.64.
+
