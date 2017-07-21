@@ -40,7 +40,7 @@ In simple linear regression, we predict scores on one variable from the scores o
 The example data in Table 1 are plotted in Figure 1. You can see that there is a positive relationship between X and Y. If you were going to predict Y from X, the higher the value of X, the higher your prediction of Y.
 
 X | Y
-- | -
+--|--
 1.00 | 1.00 |
 2.00 | 2.00 | 
 3.00 | 1.30 | 
