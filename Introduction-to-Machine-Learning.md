@@ -11,6 +11,8 @@ E = the experience of playing many games of checkers<br>
 T = the task of playing checkers.<br> 
 P = the probability that the program will win the next game.<br>
 
+$$\hat{f}(y) = \sum w_i * x_i = w_0 + w_1 * x_1 + w_2 * x_2 + \dots + w_n + x_n$$
+
 ## Supervised Learning vs. Unsupervised Learning
 
 ### Unsupervised Learning
