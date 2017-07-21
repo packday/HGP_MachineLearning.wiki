@@ -1,6 +1,4 @@
 ## What is Machine Learning?
-
-
 #### Definition
 Arthur Samuel defines ML as “the field of study that gives computers the ability to learn without being explicitly programmed.”
 
@@ -17,7 +15,10 @@ The goal of any Machine Learning problem as stated in the given definition is to
 **Selecting a Target Function**
 This step is a major design choice, the Target Function determines exactly what type of knowledge will be learned and how this will be used by the by performance program. How the function is represented involves weighing tradeoffs. On one hand, we wish to choose a very expressive model (the type of learning algorithm), which determines what type of things that can be learned. The more expressive and complex the model, the more complex tasks that can be learned. The tradeoff is that more data is needed to train more complex models.
 
+
 ![Curse of Dimensionality](https://haifengl.files.wordpress.com/2016/01/cursedimensionality.jpg?w=529&h=521)
+
+"The more features you try to learn, the more data you need"
 
 ### Supervised Learning vs. Unsupervised Learning
 **Unsupervised Learning**
