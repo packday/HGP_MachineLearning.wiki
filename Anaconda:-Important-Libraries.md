@@ -638,7 +638,7 @@ img_tinted = imresize(img_tinted, (300, 300))
 # Write the tinted image back to disk
 imsave('assets/cat_tinted.jpg', img_tinted)
 ```
-  ![Resized Image](http://cs231n.github.io/assets/cat.jpg)
+  ![Original Image](http://cs231n.github.io/assets/cat.jpg) ![Changed Image](http://cs231n.github.io/assets/cat_tinted.jpg) 
 Left: The original image. Right: The tinted and resized image.
 
 **Distance between points**
