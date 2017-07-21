@@ -52,7 +52,7 @@ X | Y
 The error of prediction for a point is the value of the point minus the predicted value (the value on the line). Table 2 shows the predicted values (Y') and the errors of prediction (Y-Y'). For example, the first point has a Y of 1.00 and a predicted Y (called Y') of 1.21. Therefore, its error of prediction is -0.21.
 
 X | Y | Y' | Y-Y' | (Y-Y')2
-- | - | -- | ---- | -------
+--|--|----|-----|--------
 1.00 | 1.00 | 1.210 | -0.210 | 0.044 | 
 2.00 | 2.00 | 1.635 | 0.365 | 0.133 | 
 3.00 | 1.30 | 2.060 | -0.760 | 0.578 | 
