@@ -1,5 +1,11 @@
 Anaconda is a freemium open source distribution of the Python and R programming languages for large-scale data processing, predictive analytics, and scientific computing, that aims to simplify package management and deployment. Package versions are managed by the package management system conda. This page highlights some of the more useful libraries, but it is encouraged to explore all of Anaconda's packages is [here](https://docs.continuum.io/anaconda/).
 
+These are the libraries that will be surveyed in this page:
+* NumPy
+* Pandas
+* SciPy
+* Matplotlib
+
 ### Numpy
 Numpy is the core library for scientific computing in Python. It provides a high-performance multidimensional array object, and tools for working with these arrays. If you are already familiar with MATLAB, you might find this tutorial useful to get started with Numpy.
 
