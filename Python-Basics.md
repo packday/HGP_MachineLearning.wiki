@@ -73,10 +73,10 @@ print('  world '.strip())  # Strip leading and trailing whitespace; prints "worl
 More information can be found in the Python [documentation](https://docs.python.org/3.5/library/stdtypes.html#string-methods).
 
 ### Containers
-
 Python includes several built-in container types: lists, dictionaries, sets, and tuples.
 
 **Lists**
+
 A list is the Python equivalent of an array, but is resizeable and can contain elements of different types:
 
 ```python
@@ -122,7 +122,6 @@ for idx, animal in enumerate(animals):
 # Prints "#1: cat", "#2: dog", "#3: monkey", each on its own line
 ```
 **List comprehensions**: When programming, frequently we want to transform one type of data into another. As a simple example, consider the following code that computes square numbers:
-
 ```python
 nums = [0, 1, 2, 3, 4]
 squares = []
@@ -143,6 +142,7 @@ even_squares = [x ** 2 for x in nums if x % 2 == 0]
 print(even_squares)  # Prints "[0, 4, 16]"
 ```
 **Dictionaries**
+
 A dictionary stores (key, value) pairs, similar to a **Map** in Java or an object in Javascript. You can use it like this:
 ```python
 d = {'cat': 'cute', 'dog': 'furry'}  # Create a new dictionary with some data
@@ -178,8 +178,8 @@ nums = [0, 1, 2, 3, 4]
 even_num_to_square = {x: x ** 2 for x in nums if x % 2 == 0}
 print(even_num_to_square)  # Prints "{0: 0, 2: 4, 4: 16}"
 ```
-
 **Sets**
+
 A set is an unordered collection of distinct elements. As a simple example, consider the following:
 ```python
 animals = {'cat', 'dog'}
@@ -209,8 +209,8 @@ from math import sqrt
 nums = {int(sqrt(x)) for x in range(30)}
 print(nums)  # Prints "{0, 1, 2, 3, 4, 5}"
 ```
-
 **Tuples**
+
 A tuple is an (immutable), which means once created can not be changed, ordered list of values. A tuple is in many ways similar to a list; one of the most important differences is that tuples can be used as keys in dictionaries and as elements of sets, while lists cannot. Here is a trivial example:
 ```python
 d = {(x, x + 1): x for x in range(10)}  # Create a dictionary with tuple keys
