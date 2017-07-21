@@ -639,6 +639,7 @@ img_tinted = imresize(img_tinted, (300, 300))
 imsave('assets/cat_tinted.jpg', img_tinted)
 ```
   ![Original Image](http://cs231n.github.io/assets/cat.jpg) ![Changed Image](http://cs231n.github.io/assets/cat_tinted.jpg) 
+
 Left: The original image. Right: The tinted and resized image.
 
 **Distance between points**
@@ -691,7 +692,7 @@ Running this code produces the following plot:
 ![plot](http://cs231n.github.io/assets/sine.png)
 
 With just a little bit of extra work we can easily plot multiple lines at once, and add a title, legend, and axis labels:
-
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -708,14 +709,14 @@ plt.ylabel('y axis label')
 plt.title('Sine and Cosine')
 plt.legend(['Sine', 'Cosine'])
 plt.show()
+```
+![Sine Cosine Plot](http://cs231n.github.io/assets/sine_cosine.png)
+You can read much more about the subplot function in the [documentation](http://matplotlib.org/api/pyplot_api.html#matplotlib.pyplot.plot).
 
-You can read much more about the plot function in the documentation.
-
-
-Subplots
+**Subplots**
 
 You can plot different things in the same figure using the subplot function. Here is an example:
-
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -739,14 +740,14 @@ plt.title('Cosine')
 
 # Show the figure.
 plt.show()
+```
+![Subplots](http://cs231n.github.io/assets/sine_cosine_subplot.png)
+You can read much more about the subplot function in the [documentation](http://matplotlib.org/api/pyplot_api.html#matplotlib.pyplot.subplot).
 
-You can read much more about the subplot function in the documentation.
-
-
-Images
+**Images**
 
 You can use the imshow function to show images. Here is an example:
-
+```python
 import numpy as np
 from scipy.misc import imread, imresize
 import matplotlib.pyplot as plt
@@ -766,3 +767,5 @@ plt.subplot(1, 2, 2)
 # explicitly cast the image to uint8 before displaying it.
 plt.imshow(np.uint8(img_tinted))
 plt.show()
+```
+![Images](http://cs231n.github.io/assets/cat_tinted_imshow.png)
