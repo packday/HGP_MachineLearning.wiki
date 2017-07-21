@@ -2,5 +2,5 @@ Data science is an interdisciplinary field about scientific that combines elemen
 
 ## Table of Contents
 1. [Anaconda](https://github.com/packday/HGP_MachineLearning/wiki/Anaconda:-Important-Libraries)
-2. [Python Basics]()
+2. [Python Basics](https://github.com/packday/HGP_MachineLearning/wiki/Python-Basics)
 3. [Machine Learning]()
